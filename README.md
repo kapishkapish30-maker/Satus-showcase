@@ -20,10 +20,10 @@ This repository shows what Satus is and how it works. The source code is private
 - **Work from an iPhone.** A Home Screen app reaches the Mac from any network, over a private connection, and asks for a code every time.
 - **Send files from far away.** "Send me the lab report" brings a document, photo, video or whole folder from the Mac to the owner's phone or WhatsApp. If two files have similar names, it asks which one.
 - **Keep photos from the phone.** "Save this as hall ticket in Documents" stores the photo itself, or turns it into a PDF.
-- **Run terminal commands.** Only with a code of its own. Commands that change something are shown first, and the most dangerous are refused.
+- **Run terminal commands.** Only with a code of its own. Commands that change something are shown first, and the most dangerous are refused. Long ones can run in the background, and it tells you when they finish.
 - **Remember.** Reminders, timers, notes, lists and a five-minute voice recorder.
 - **Prepare assignments.** A question paper goes in, and a PDF with a front page and draft answers comes out.
-- **Warn you.** It speaks up about risky websites, a low battery and more.
+- **Warn you.** It speaks up about risky websites and downloads, a battery that is low or dropping fast, loud headphones, heat and more, and names the app behind it. "What warnings did I get today?" lists them.
 
 ## A look inside
 
@@ -69,7 +69,7 @@ From the full test on 31 December 2026. Most voices were computer voices in simu
 
 | Test | Result |
 |---|---|
-| Automatic checks | 900 of 900 pass |
+| Automatic checks | 944 of 944 pass |
 | Spoken requests understood, 4 voices, quiet and noisy | 329 of 360 |
 | Time from the last word to a simple answer | 0.8 seconds (median) |
 | Real calls of "Satus" in three recorded videos | 12 of 12 noticed |
