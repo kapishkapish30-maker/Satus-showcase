@@ -20,11 +20,12 @@ This repository shows what Satus is and how it works. The source code is private
 - **Work from an iPhone.** A Home Screen app reaches the Mac from any network, over a private connection, and asks for a code every time.
 - **Send files from far away.** "Send me the lab report" brings a document, photo, video or whole folder from the Mac to the owner's phone or WhatsApp. If two files have similar names, it asks which one.
 - **Keep photos from the phone.** "Save this as hall ticket in Documents" stores the photo itself, or turns it into a PDF.
-- **Run terminal commands.** Only with a code of its own. Commands that change something are shown first, and the most dangerous are refused. Long ones can run in the background, and it tells you when they finish.
+- **Run terminal commands.** Only with a code of its own. Commands that only look run at once, everything that could change something is shown first, and the most dangerous are refused. Long ones can run in the background, and it tells you when they finish.
 - **Remember.** Reminders, timers, notes, lists and a five-minute voice recorder.
 - **Prepare assignments.** A question paper goes in, and a PDF with a front page and draft answers comes out.
 - **Answer medical questions.** Short answers from open textbooks and US National Institutes of Health material kept on the Mac, with the sources shown. In an emergency it says at once whom to call. It is a study aid, not a doctor.
 - **Teach engineering.** Exact answers with formulas, units and worked steps, and the page from the owner's own books.
+- **Help with code.** Programs, errors and coding doubts go to the strongest AI available instead of the quickest.
 - **Warn you.** It speaks up about risky websites and downloads, a battery that is low or dropping fast, loud headphones, heat and more, and names the app behind it. "What warnings did I get today?" lists them.
 
 ## A look inside
@@ -51,7 +52,7 @@ Type or talk, and hear the answers on the phone. The app keeps no code and no co
 1. The name ear hears "Satus", and speech to text writes down the rest.
 2. If the request fits a simple rule, it runs at once, without any AI.
 3. Otherwise a language model decides what to do and which tool to use.
-4. If an online AI is slow to start, another one or the Mac's own AI begins as well, and the first answer wins.
+4. Coding questions go to the strongest AI. For the rest, if an online AI is slow to start, another one or the Mac's own AI begins as well, and the first answer wins.
 5. The answer is spoken, and you can interrupt it.
 
 | Part | Built with |
@@ -67,11 +68,13 @@ Type or talk, and hear the answers on the phone. The app keeps no code and no co
 
 ## Test results
 
-From the full test on 31 December 2026. Most voices were computer voices in simulated rooms.
+From the full tests on 31 December 2026 and 1 January 2027. Most voices were computer voices in simulated rooms.
 
 | Test | Result |
 |---|---|
-| Automatic checks | 1,050 of 1,050 pass |
+| Automatic checks | 1,064 of 1,064 pass |
+| Two requests said together, every pair of 251 | 251,000 of 251,000 understood |
+| Volumes, timers, clock times, sums and units, compared with the right answer | 81,144 of 81,144 |
 | Spoken requests understood, 4 voices, quiet and noisy | 329 of 360 |
 | Time from the last word to a simple answer | 0.8 seconds (median) |
 | Real calls of "Satus" in three recorded videos | 12 of 12 noticed |
