@@ -71,7 +71,7 @@ From the full test on 31 December 2026. Most voices were computer voices in simu
 
 | Test | Result |
 |---|---|
-| Automatic checks | 1,047 of 1,047 pass |
+| Automatic checks | 1,050 of 1,050 pass |
 | Spoken requests understood, 4 voices, quiet and noisy | 329 of 360 |
 | Time from the last word to a simple answer | 0.8 seconds (median) |
 | Real calls of "Satus" in three recorded videos | 12 of 12 noticed |
