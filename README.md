@@ -24,6 +24,7 @@ This repository shows what Satus is and how it works. The source code is private
 - **Remember.** Reminders, timers, notes, lists and a five-minute voice recorder.
 - **Prepare assignments.** A question paper goes in, and a PDF with a front page and draft answers comes out.
 - **Answer medical questions.** Short answers from open textbooks and US National Institutes of Health material kept on the Mac, with the sources shown. In an emergency it says at once whom to call. It is a study aid, not a doctor.
+- **Teach engineering.** Exact answers with formulas, units and worked steps, and the page from the owner's own books.
 - **Warn you.** It speaks up about risky websites and downloads, a battery that is low or dropping fast, loud headphones, heat and more, and names the app behind it. "What warnings did I get today?" lists them.
 
 ## A look inside
@@ -70,7 +71,7 @@ From the full test on 31 December 2026. Most voices were computer voices in simu
 
 | Test | Result |
 |---|---|
-| Automatic checks | 1,015 of 1,015 pass |
+| Automatic checks | 1,047 of 1,047 pass |
 | Spoken requests understood, 4 voices, quiet and noisy | 329 of 360 |
 | Time from the last word to a simple answer | 0.8 seconds (median) |
 | Real calls of "Satus" in three recorded videos | 12 of 12 noticed |
