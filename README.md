@@ -28,7 +28,7 @@ This repository shows what Satus is and how it works. The source code is private
 - **Answer medical questions.** Short answers from open textbooks and US National Institutes of Health material kept on the Mac, with the sources shown. In an emergency it says at once whom to call. It is a study aid, not a doctor.
 - **Teach engineering.** Exact answers with formulas, units and worked steps, and the page from the owner's own books.
 - **Help with code.** Programs, errors and coding doubts go to the strongest AI available instead of the quickest.
-- **Warn you.** It speaks up about risky websites and downloads, a battery that is low or dropping fast, loud headphones, heat and more, and names the app behind it. When the reason is gone, the old warning says so. "What warnings did I get today?" lists them.
+- **Warn you.** It speaks up about risky websites and downloads, if you like with the verdict of the security companies on VirusTotal, a battery that is low or dropping fast, loud headphones, heat and more, and names the app behind it. When the reason is gone, the old warning says so. "What warnings did I get today?" lists them.
 
 ## A look inside
 
@@ -74,12 +74,13 @@ From the full tests on 31 December 2026 and 1 January 2027. Most voices were com
 
 | Test | Result |
 |---|---|
-| Automatic checks | 1,164 of 1,164 pass |
+| Automatic checks | 1,256 of 1,256 pass |
 | Two requests said together, every pair of 254 | 257,048 of 257,048 understood |
 | Volumes, timers, clock times, sums and units, compared with the right answer | 81,144 of 81,144 |
 | Spoken requests understood, 4 voices, quiet and noisy | 329 of 360 |
 | Spoken requests for files, sharing and everyday things, 4 voices, quiet, noisy and far away | 401 of 416 |
 | Own voice taken for a request: 30 tricky sentences, from the Mac's speakers and from a phone beside it, three rounds | 2 of 360 |
+| The same in the worst room: speakers at full volume, a strong echo and a busy Mac, 40 sentences | 1 of 40, before the last update 10 |
 | Parts put down on a pretend board, seen from many sides: right place wrongly blamed / wrong place noticed | 0 of 144 / 232 of 242 |
 | Time from the last word to a simple answer | 0.8 seconds (median) |
 | Real calls of "Satus" in three recorded videos | 12 of 12 noticed |
