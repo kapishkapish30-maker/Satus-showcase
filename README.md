@@ -15,7 +15,8 @@ This repository shows what Satus is and how it works. The source code is private
 - **Talk naturally.** Say "Satus" once, then keep talking until you say "Thank you, Satus" or "Nanri, Satus".
 - **Control the Mac.** Apps, volume, brightness, music, calls, messages, windows and files.
 - **Hear its name in noise.** A small neural network listens for one word only, even with a television on.
-- **See.** It says what you're holding, explains what's on the screen, and guides you through building a circuit.
+- **See.** It says what you're holding, explains what's on the screen, and guides you through building a circuit. If a part goes in the wrong place, it says so and shows the right one.
+- **Hand gestures.** With the camera on, an open palm wakes them: swipe to switch windows, pinch to move one, hold a fist to close it.
 - **Read the news.** Headlines from Indian papers and TV channels, in many languages.
 - **Work from an iPhone.** A Home Screen app reaches the Mac from any network, over a private connection, and asks for a code every time.
 - **Show and control the Mac's screen from the iPhone.** Live, by touch: click, scroll, drag, zoom, and type with the phone's keyboard. It needs a second code every time, and the Mac always shows when the phone is looking.
@@ -73,11 +74,13 @@ From the full tests on 31 December 2026 and 1 January 2027. Most voices were com
 
 | Test | Result |
 |---|---|
-| Automatic checks | 1,116 of 1,116 pass |
+| Automatic checks | 1,142 of 1,142 pass |
 | Two requests said together, every pair of 254 | 257,048 of 257,048 understood |
 | Volumes, timers, clock times, sums and units, compared with the right answer | 81,144 of 81,144 |
 | Spoken requests understood, 4 voices, quiet and noisy | 329 of 360 |
-| Spoken requests for files, sharing and everyday things, 4 voices, quiet, noisy and far away | 403 of 416 |
+| Spoken requests for files, sharing and everyday things, 4 voices, quiet, noisy and far away | 401 of 416 |
+| Own voice taken for a request: 30 tricky sentences, from the Mac's speakers and from a phone beside it | 0 of 120 |
+| Parts put down on a pretend board, seen from many sides: right place wrongly blamed / wrong place noticed | 0 of 144 / 232 of 242 |
 | Time from the last word to a simple answer | 0.8 seconds (median) |
 | Real calls of "Satus" in three recorded videos | 12 of 12 noticed |
 | Ordinary speech, looking for false wake-ups | None in 52 minutes |
