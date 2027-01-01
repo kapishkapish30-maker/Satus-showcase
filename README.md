@@ -74,12 +74,12 @@ From the full tests on 31 December 2026 and 1 January 2027. Most voices were com
 
 | Test | Result |
 |---|---|
-| Automatic checks | 1,142 of 1,142 pass |
+| Automatic checks | 1,143 of 1,143 pass |
 | Two requests said together, every pair of 254 | 257,048 of 257,048 understood |
 | Volumes, timers, clock times, sums and units, compared with the right answer | 81,144 of 81,144 |
 | Spoken requests understood, 4 voices, quiet and noisy | 329 of 360 |
 | Spoken requests for files, sharing and everyday things, 4 voices, quiet, noisy and far away | 401 of 416 |
-| Own voice taken for a request: 30 tricky sentences, from the Mac's speakers and from a phone beside it | 0 of 120 |
+| Own voice taken for a request: 30 tricky sentences, from the Mac's speakers and from a phone beside it, three rounds | 2 of 360 |
 | Parts put down on a pretend board, seen from many sides: right place wrongly blamed / wrong place noticed | 0 of 144 / 232 of 242 |
 | Time from the last word to a simple answer | 0.8 seconds (median) |
 | Real calls of "Satus" in three recorded videos | 12 of 12 noticed |
