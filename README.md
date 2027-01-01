@@ -18,6 +18,7 @@ This repository shows what Satus is and how it works. The source code is private
 - **See.** It says what you're holding, explains what's on the screen, and guides you through building a circuit.
 - **Read the news.** Headlines from Indian papers and TV channels, in many languages.
 - **Work from an iPhone.** A Home Screen app reaches the Mac from any network, over a private connection, and asks for a code every time.
+- **Show and control the Mac's screen from the iPhone.** Live, by touch: click, scroll, drag, zoom and type. It needs a second code every time, and the Mac always shows when the phone is looking.
 - **Send files from far away.** "Send me the lab report" brings a document, photo, video or whole folder from the Mac to the owner's phone or WhatsApp. If two files have similar names, it asks which one.
 - **Keep photos from the phone.** "Save this as hall ticket in Documents" stores the photo itself, or turns it into a PDF.
 - **Run terminal commands.** Only with a code of its own. Commands that only look run at once, everything that could change something is shown first, and the most dangerous are refused. Long ones can run in the background, and it tells you when they finish.
@@ -26,7 +27,7 @@ This repository shows what Satus is and how it works. The source code is private
 - **Answer medical questions.** Short answers from open textbooks and US National Institutes of Health material kept on the Mac, with the sources shown. In an emergency it says at once whom to call. It is a study aid, not a doctor.
 - **Teach engineering.** Exact answers with formulas, units and worked steps, and the page from the owner's own books.
 - **Help with code.** Programs, errors and coding doubts go to the strongest AI available instead of the quickest.
-- **Warn you.** It speaks up about risky websites and downloads, a battery that is low or dropping fast, loud headphones, heat and more, and names the app behind it. "What warnings did I get today?" lists them.
+- **Warn you.** It speaks up about risky websites and downloads, a battery that is low or dropping fast, loud headphones, heat and more, and names the app behind it. When the reason is gone, the old warning says so. "What warnings did I get today?" lists them.
 
 ## A look inside
 
@@ -72,7 +73,7 @@ From the full tests on 31 December 2026 and 1 January 2027. Most voices were com
 
 | Test | Result |
 |---|---|
-| Automatic checks | 1,064 of 1,064 pass |
+| Automatic checks | 1,087 of 1,087 pass |
 | Two requests said together, every pair of 251 | 251,000 of 251,000 understood |
 | Volumes, timers, clock times, sums and units, compared with the right answer | 81,144 of 81,144 |
 | Spoken requests understood, 4 voices, quiet and noisy | 329 of 360 |
