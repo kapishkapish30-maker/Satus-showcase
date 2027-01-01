@@ -74,7 +74,7 @@ From the full tests on 31 December 2026 and 1 January 2027. Most voices were com
 
 | Test | Result |
 |---|---|
-| Automatic checks | 1,147 of 1,147 pass |
+| Automatic checks | 1,148 of 1,148 pass |
 | Two requests said together, every pair of 254 | 257,048 of 257,048 understood |
 | Volumes, timers, clock times, sums and units, compared with the right answer | 81,144 of 81,144 |
 | Spoken requests understood, 4 voices, quiet and noisy | 329 of 360 |
